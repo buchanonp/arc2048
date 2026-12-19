@@ -1,0 +1,14 @@
+{
+  "name": "arc2048",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A neon take on the 2048 puzzle, served as a Cloudflare Worker.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "license": "MIT"
+}

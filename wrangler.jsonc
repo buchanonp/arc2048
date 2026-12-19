@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "arc2048",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  // Bundle index.html into the Worker as a text string.
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  // Only these paths go to the game. Everything else on philbuchanon.com
+  // stays with the portfolio Worker.
+  "routes": [
+    { "pattern": "philbuchanon.com/arc2048*", "zone_name": "philbuchanon.com" },
+    { "pattern": "philbuchanon.com/arc2048/*", "zone_name": "philbuchanon.com" }
+  ],
+  "workers_dev": false
+}
